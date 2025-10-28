@@ -1,6 +1,5 @@
 .DS_Store
-#临时去掉env
-# .env
+.env
 .gclient_done
 **/.npmrc
 .tags*
